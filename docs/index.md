@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (1226 estudios)
+# Estudios de vivienda: Colombia — Aptología (1227 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1117,6 +1117,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bogotá (Colombia) vs Monterrey (México): Monterrey (México) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-monterrey-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-monterrey-mx>
 - [Venta en Bogotá (Colombia) vs Necochea (Argentina): Bogotá (Colombia) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-necochea-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-necochea-ar>
 - [Venta en Bogotá (Colombia) vs Pelotas (Brasil): Bogotá (Colombia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-pelotas-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-pelotas-br>
+- [Venta en Bogotá (Colombia) vs Puchuncaví (Chile): Puchuncaví (Chile) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-puchuncavi-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-puchuncavi-cl>
 - [Venta en Bogotá (Colombia) vs Saint-Denis (Francia): Saint-Denis (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-saint-denis-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-saint-denis-fr>
 - [Venta en Bogotá (Colombia) vs Vila Nova de Famalicão (Portugal): Vila Nova de Famalicão (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-vila-nova-de-famalicao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-vila-nova-de-famalicao-pt>
 - [Venta en Bogotá (Colombia) vs Villa la Angostura (Argentina): Villa la Angostura (Argentina) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-villa-la-angostura-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-villa-la-angostura-ar>
