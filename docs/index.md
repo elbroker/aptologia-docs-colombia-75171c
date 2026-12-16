@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (1227 estudios)
+# Estudios de vivienda: Colombia — Aptología (1228 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1137,6 +1137,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bucaramanga (Colombia): con portería o vigilancia el m² cuesta 0,7 % más (diciembre de 2026)](prima-porteria-venta-bucaramanga-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-porteria-venta-bucaramanga-colombia>
 - [Venta en Cali (Colombia) vs Cañuelas (Argentina): Cañuelas (Argentina) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-canuelas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-canuelas-ar>
 - [Venta en Cali (Colombia) vs Concepción (Chile): Concepción (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-concepcion-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-concepcion-cl>
+- [Venta en Cali (Colombia) vs Coquimbo (Chile): Coquimbo (Chile) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-coquimbo-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-coquimbo-cl>
 - [Venta en Cali (Colombia) vs Fafe (Portugal): Fafe (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-fafe-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-fafe-pt>
 - [Venta en Cali (Colombia) vs Kamloops (Canadá): Kamloops (Canadá) es 3,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-kamloops-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-kamloops-ca>
 - [Venta en Cali (Colombia) vs Langford (Canadá): Langford (Canadá) es 4,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-langford-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-langford-ca>
